@@ -64,3 +64,5 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260511170946-3700d4141b60 // indirect
 	google.golang.org/grpc v1.81.0 // indirect
 )
+
+replace golang.org/x/crypto v0.51.0 => patch.socket.dev/gopatch/6cc66f9e-e46b-472f-b692-cf47fb88d1f2 v0.51.0-socketpatch.1

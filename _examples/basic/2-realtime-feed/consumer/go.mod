@@ -41,3 +41,5 @@ require (
 	golang.org/x/net v0.54.0 // indirect
 	golang.org/x/sys v0.44.0 // indirect
 )
+
+replace golang.org/x/crypto v0.51.0 => patch.socket.dev/gopatch/6cc66f9e-e46b-472f-b692-cf47fb88d1f2 v0.51.0-socketpatch.1
